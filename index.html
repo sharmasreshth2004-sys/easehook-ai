@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EaseHook AI generates scroll-stopping marketing hooks for Instagram, LinkedIn, Facebook, and YouTube.">
+  <title>EaseHook AI | Create Scroll-Stopping Hooks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="navbar">
+      <a class="brand" href="#top" aria-label="EaseHook AI home">
+        <span class="brand-mark">EH</span>
+        <span>EaseHook AI</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#stats">Stats</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
+        <span aria-hidden="true">Light</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">AI hook studio for growth teams</p>
+          <h1><span>Create Scroll-Stopping</span><span>Hooks in Seconds</span></h1>
+          <p class="subtitle">Generate marketing hooks for Instagram, LinkedIn, Facebook and YouTube.</p>
+          <div class="hero-actions" aria-label="EaseHook highlights">
+            <span>100+ templates</span>
+            <span>Platform-aware</span>
+            <span>Copy-ready</span>
+          </div>
+        </div>
+
+        <div class="generator-grid" aria-label="Hook generator">
+          <form class="glass-card generator-card" id="hookForm">
+            <div class="card-heading">
+              <span class="status-dot"></span>
+              <p>Generate a hook</p>
+            </div>
+
+            <label for="productName">Product Name</label>
+            <input id="productName" name="productName" type="text" placeholder="e.g. EaseHook AI" autocomplete="off" required>
+
+            <label for="targetAudience">Target Audience</label>
+            <input id="targetAudience" name="targetAudience" type="text" placeholder="e.g. solo founders" autocomplete="off" required>
+
+            <label for="platform">Platform</label>
+            <select id="platform" name="platform">
+              <option value="Instagram">Instagram</option>
+              <option value="LinkedIn">LinkedIn</option>
+              <option value="Facebook">Facebook</option>
+              <option value="YouTube">YouTube</option>
+            </select>
+
+            <button class="primary-button" type="submit">
+              <span class="button-label">Generate Hook</span>
+              <span class="button-loader" aria-hidden="true"></span>
+              <span aria-hidden="true">-&gt;</span>
+            </button>
+
+            <div class="form-actions" aria-label="Generator actions">
+              <button class="ghost-button" id="randomButton" type="button">Random Hook</button>
+              <button class="ghost-button" id="clearButton" type="button">Clear</button>
+            </div>
+          </form>
+
+          <section class="glass-card output-card" aria-live="polite">
+            <div class="card-heading">
+              <span class="status-dot blue"></span>
+              <p>Output</p>
+            </div>
+
+            <p class="output-text" id="hookOutput">Your generated hook will appear here. Add your product, audience, and platform to get a sharp first line.</p>
+
+            <div class="output-meta">
+              <span id="templateCategory">Ready</span>
+              <span id="characterCount">0 characters</span>
+              <button class="copy-button" id="copyButton" type="button">Copy Hook</button>
+            </div>
+
+            <div class="hook-counter" aria-label="Generated hook count">
+              <span id="hookCounter">0</span>
+              <span>hooks generated this session</span>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section stats-section" id="stats">
+        <div class="section-heading">
+          <p class="eyebrow">Creative performance layer</p>
+          <h2>Built to turn blank screens into sharper publishing decisions.</h2>
+        </div>
+
+        <div class="stats-grid">
+          <article class="glass-card stat-card">
+            <span>120+</span>
+            <p>Hook patterns across curiosity, urgency, proof, story, and value angles.</p>
+          </article>
+
+          <article class="glass-card stat-card">
+            <span>4</span>
+            <p>Platform tones for Instagram, LinkedIn, Facebook, and YouTube workflows.</p>
+          </article>
+
+          <article class="glass-card stat-card">
+            <span>1 click</span>
+            <p>Copy-ready output with local save, counters, and fast iteration controls.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section features-section" id="features">
+        <div class="section-heading">
+          <p class="eyebrow">Built for fast publishing</p>
+          <h2>Hooks that understand where your audience is scrolling.</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="glass-card feature-card">
+            <span class="feature-icon">AI</span>
+            <h3>Category-Based Templates</h3>
+            <p>Pull from curiosity, storytelling, urgency, contrarian, problem-solution, proof, and value-driven angles.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <span class="feature-icon">PX</span>
+            <h3>Platform-Aware Output</h3>
+            <p>Each generated hook adapts the tone for Instagram, LinkedIn, Facebook, or YouTube without extra setup.</p>
+          </article>
+
+          <article class="glass-card feature-card">
+            <span class="feature-icon">CP</span>
+            <h3>Copy in One Click</h3>
+            <p>Move from idea to post faster with polished hooks ready for captions, carousels, videos, and ads.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="about-panel">
+          <div>
+            <p class="eyebrow">About EaseHook AI</p>
+            <h2>A lightweight creative assistant for sharper first impressions.</h2>
+          </div>
+          <p>EaseHook AI helps creators, marketers, and founders turn a product idea into attention-worthy opening lines. It is intentionally fast, focused, and simple enough to use while planning a campaign or drafting tomorrow's posts.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <p>Copyright 2026 EaseHook AI.</p>
+        <span>Premium hook generation for creators, marketers, and founders.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#stats">Stats</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Hook copied to clipboard</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
