@@ -85,14 +85,22 @@
               <span class="module-badge live">Live</span>
             </div>
 
-            <div class="buddy-chat">
+            <div class="buddy-chat" id="buddyChat" aria-live="polite">
               <div class="chat-bubble assistant">
                 <p>What are you creating today? Pick a format or describe your idea — I'll help you plan, write, and refine it without leaving this workspace.</p>
               </div>
-              <div class="chat-input-mock" aria-hidden="true">
+              <div class="chat-input-mock">
+                <textarea id="buddyInput" rows="1" placeholder="Describe your content idea..." aria-label="Describe your content idea"></textarea>
                 <span>Describe your content idea…</span>
-                <button type="button" class="chat-send" tabindex="-1">Send</button>
+                <button id="buddySend" type="button" class="chat-send">Send</button>
               </div>
+            </div>
+
+            <div class="buddy-actions" aria-label="Content Buddy actions">
+              <button class="ghost-button" id="buddyCopy" type="button">Copy response</button>
+              <button class="ghost-button" id="buddyRegenerate" type="button">Regenerate</button>
+              <button class="ghost-button" id="buddyClear" type="button">Clear chat</button>
+              <button class="mode-toggle" id="modeToggle" type="button" aria-pressed="false">Beginner mode</button>
             </div>
 
             <div class="suggestion-row" aria-label="Content format suggestions">
@@ -391,6 +399,22 @@
     </div>
 
     <div class="toast" id="toast" role="status" aria-live="polite">Hook copied to clipboard</div>
+
+    <div class="studio-modal" id="studioModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="studioTitle">
+      <section class="studio-panel glass-card">
+        <div class="studio-header">
+          <div><p class="eyebrow">Creator Workspace</p><h3 id="studioTitle">Generate Ideas</h3></div>
+          <button class="studio-close" id="studioClose" type="button" aria-label="Close workspace tool">&times;</button>
+        </div>
+        <p class="studio-help" id="studioHelp"></p>
+        <textarea class="studio-input" id="studioInput" placeholder="Add a topic or paste content to work with..."></textarea>
+        <div class="studio-actions">
+          <button class="primary-button" id="studioGenerate" type="button"><span class="button-label">Generate</span></button>
+          <button class="ghost-button" id="studioCopy" type="button">Copy result</button>
+        </div>
+        <div class="studio-output" id="studioOutput" aria-live="polite">Your result will appear here.</div>
+      </section>
+    </div>
 
     <script src="script.js"></script>
   </body>
