@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EaseHook AI | Creator Workspace — Zero Tab Switching</title>
+
+    <meta name="description" content="EaseHook AI is the creator workspace that eliminates tab switching. Plan, create, improve and prepare content for publishing from one intelligent workspace.">
+
+    <meta name="keywords" content="Creator Workspace, AI Content Buddy, Hook Generator, Content Marketing, No Tab Switching, Creator Tools">
+
+    <meta name="author" content="Sreshth Sharma">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="navbar">
+        <a class="brand" href="#top" aria-label="EaseHook AI home">
+          <span class="brand-mark">EH</span>
+          <span>EaseHook AI</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#buddy">AI Buddy</a>
+          <a href="#workspace">Workspace</a>
+          <a href="#hook-generator">Hooks</a>
+          <a href="#features">Features</a>
+          <a href="#roadmap">Roadmap</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="nav-cta" href="#hook-generator">Start Creating</a>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme">
+            <span aria-hidden="true">Light</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="top">
+        <!-- Hero -->
+        <section class="hero section hero-landing">
+          <div class="hero-copy hero-copy-centered">
+            <p class="eyebrow">Creator Workspace</p>
+            <h1>
+              <span>Everything Creators Need.</span>
+              <span>One Workspace.</span>
+              <span class="gradient-text">Zero Tab Switching.</span>
+            </h1>
+            <p class="subtitle">Plan, create, improve and prepare your content for publishing from one intelligent workspace.</p>
+            <div class="hero-cta">
+              <a class="primary-button hero-button" href="#hook-generator">
+                <span class="button-label">Start Creating</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="secondary-button hero-button" href="#workspace">Explore Workspace</a>
+            </div>
+            <div class="hero-trust" aria-label="EaseHook highlights">
+              <span>No tab switching</span>
+              <span>Idea to publish</span>
+              <span>Creator-first</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- AI Content Buddy -->
+        <section class="section buddy-section" id="buddy">
+          <div class="section-heading section-heading-centered">
+            <p class="eyebrow">Main Feature</p>
+            <h2>AI Content Buddy</h2>
+            <p class="section-subtitle">Your intelligent assistant for every stage of the creator workflow — from spark to publish-ready content.</p>
+          </div>
+
+          <div class="buddy-panel glass-card">
+            <div class="buddy-header">
+              <div class="buddy-avatar" aria-hidden="true">AI</div>
+              <div>
+                <p class="buddy-name">EaseHook Content Buddy</p>
+                <p class="buddy-status"><span class="status-dot"></span> Ready to assist</p>
+              </div>
+              <span class="module-badge live">Live</span>
+            </div>
+
+            <div class="buddy-chat">
+              <div class="chat-bubble assistant">
+                <p>What are you creating today? Pick a format or describe your idea — I'll help you plan, write, and refine it without leaving this workspace.</p>
+              </div>
+              <div class="chat-input-mock" aria-hidden="true">
+                <span>Describe your content idea…</span>
+                <button type="button" class="chat-send" tabindex="-1">Send</button>
+              </div>
+            </div>
+
+            <div class="suggestion-row" aria-label="Content format suggestions">
+              <button class="suggestion-chip" type="button" data-suggestion="Instagram Reel">Instagram Reel</button>
+              <button class="suggestion-chip" type="button" data-suggestion="LinkedIn Post">LinkedIn Post</button>
+              <button class="suggestion-chip" type="button" data-suggestion="YouTube Script">YouTube Script</button>
+              <button class="suggestion-chip" type="button" data-suggestion="Facebook Ad">Facebook Ad</button>
+              <button class="suggestion-chip" type="button" data-suggestion="Blog">Blog</button>
+              <button class="suggestion-chip" type="button" data-suggestion="Product Launch">Product Launch</button>
+            </div>
+
+            <ul class="capability-list" aria-label="AI Content Buddy capabilities">
+              <li><span class="cap-check" aria-hidden="true">✓</span> Generate Ideas</li>
+              <li><span class="cap-check" aria-hidden="true">✓</span> Generate Hooks</li>
+              <li><span class="cap-check" aria-hidden="true">✓</span> Write Scripts</li>
+              <li><span class="cap-check" aria-hidden="true">✓</span> Improve Content</li>
+              <li><span class="cap-check" aria-hidden="true">✓</span> Analyze Content</li>
+              <li><span class="cap-check" aria-hidden="true">✓</span> Organize Creator Workflow</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Creator Workspace -->
+        <section class="section workspace-section" id="workspace">
+          <div class="section-heading">
+            <p class="eyebrow">Dashboard</p>
+            <h2>Creator Workspace</h2>
+            <p class="section-subtitle">Every tool you need to move from idea to publish — organized in one premium dashboard.</p>
+          </div>
+
+          <div class="workspace-grid">
+            <article class="glass-card workspace-card">
+              <span class="workspace-icon">💡</span>
+              <h3>Ideas</h3>
+              <p>Capture sparks, angles, and campaign concepts before they disappear.</p>
+              <span class="module-badge soon">Coming Soon</span>
+            </article>
+
+            <a class="glass-card workspace-card workspace-card-active" href="#hook-generator">
+              <span class="workspace-icon">⚡</span>
+              <h3>Hooks</h3>
+              <p>Generate scroll-stopping openers for every platform — live and ready now.</p>
+              <span class="module-badge live">Active</span>
+            </a>
+
+            <article class="glass-card workspace-card">
+              <span class="workspace-icon">📝</span>
+              <h3>Scripts</h3>
+              <p>Turn hooks into full video scripts, carousels, and long-form drafts.</p>
+              <span class="module-badge soon">Coming Soon</span>
+            </article>
+
+            <article class="glass-card workspace-card">
+              <span class="workspace-icon">✍️</span>
+              <h3>Captions</h3>
+              <p>Write platform-native captions that match your voice and format.</p>
+              <span class="module-badge soon">Coming Soon</span>
+            </article>
+
+            <article class="glass-card workspace-card">
+              <span class="workspace-icon">🎯</span>
+              <h3>CTA</h3>
+              <p>Craft calls-to-action that convert viewers into customers.</p>
+              <span class="module-badge soon">Coming Soon</span>
+            </article>
+
+            <article class="glass-card workspace-card">
+              <span class="workspace-icon">🔄</span>
+              <h3>Repurpose</h3>
+              <p>Transform one piece of content into posts for every channel.</p>
+              <span class="module-badge soon">Coming Soon</span>
+            </article>
+
+            <article class="glass-card workspace-card">
+              <span class="workspace-icon">📚</span>
+              <h3>History</h3>
+              <p>Review past generations, favorites, and campaign iterations.</p>
+              <span class="module-badge soon">Coming Soon</span>
+            </article>
+          </div>
+        </section>
+
+        <!-- Hook Generator (preserved) -->
+        <section class="section generator-section" id="hook-generator">
+          <div class="section-heading">
+            <p class="eyebrow">Live Module</p>
+            <h2>Hook Generator</h2>
+            <p class="section-subtitle">Your first workspace module — fully working. Generate platform-aware hooks in seconds.</p>
+          </div>
+
+          <div class="generator-grid" aria-label="Hook generator">
+            <form class="glass-card generator-card" id="hookForm">
+              <div class="card-heading">
+                <span class="status-dot"></span>
+                <p>Generate a hook</p>
+              </div>
+
+              <label for="productName">Product Name</label>
+              <input id="productName" name="productName" type="text" placeholder="e.g. EaseHook AI" autocomplete="off" required>
+
+              <label for="targetAudience">Target Audience</label>
+              <input id="targetAudience" name="targetAudience" type="text" placeholder="e.g. solo founders" autocomplete="off" required>
+
+              <label for="platform">Platform</label>
+              <select id="platform" name="platform">
+                <option value="Instagram">Instagram</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="Facebook">Facebook</option>
+                <option value="YouTube">YouTube</option>
+              </select>
+
+              <button class="primary-button" type="submit">
+                <span class="button-label">Generate Hook</span>
+                <span class="button-loader" aria-hidden="true"></span>
+                <span aria-hidden="true">→</span>
+              </button>
+
+              <div class="form-actions" aria-label="Generator actions">
+                <button class="ghost-button" id="randomButton" type="button">Random Hook</button>
+                <button class="ghost-button" id="clearButton" type="button">Clear</button>
+              </div>
+            </form>
+
+            <section class="glass-card output-card" aria-live="polite">
+              <div class="card-heading">
+                <span class="status-dot blue"></span>
+                <p>Output</p>
+              </div>
+
+              <p class="output-text" id="hookOutput">Your generated hook will appear here. Add your product, audience, and platform to get a sharp first line.</p>
+
+              <div class="output-meta">
+                <span id="templateCategory">Ready</span>
+                <span id="characterCount">0 characters</span>
+                <button class="copy-button" id="copyButton" type="button">Copy Hook</button>
+              </div>
+
+              <div class="hook-counter" aria-label="Generated hook count">
+                <span id="hookCounter">0</span>
+                <span>hooks generated this session</span>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <!-- Analyze -->
+        <section class="section analyze-section" id="analyze">
+          <div class="section-heading">
+            <p class="eyebrow">Intelligence Layer</p>
+            <h2>Analyze &amp; Improve</h2>
+            <p class="section-subtitle">Future-ready AI modules that score, refine, and elevate your content before you hit publish.</p>
+          </div>
+
+          <div class="analyze-grid">
+            <article class="glass-card analyze-card">
+              <span class="analyze-icon">🩺</span>
+              <h3>Content Doctor</h3>
+              <p>Diagnose weak spots in your draft and get actionable improvement suggestions.</p>
+              <span class="module-badge soon">Coming Soon</span>
+            </article>
+
+            <article class="glass-card analyze-card">
+              <span class="analyze-icon">📊</span>
+              <h3>Hook Score</h3>
+              <p>Rate your opening line for curiosity, clarity, and scroll-stopping power.</p>
+              <span class="module-badge soon">Coming Soon</span>
+            </article>
+
+            <article class="glass-card analyze-card">
+              <span class="analyze-icon">👁️</span>
+              <h3>Visual Analyzer</h3>
+              <p>Evaluate thumbnails, carousels, and visual hooks for maximum impact.</p>
+              <span class="module-badge soon">Coming Soon</span>
+            </article>
+
+            <article class="glass-card analyze-card">
+              <span class="analyze-icon">✏️</span>
+              <h3>Grammar</h3>
+              <p>Polish grammar and tone without leaving your creator workflow.</p>
+              <span class="module-badge soon">Coming Soon</span>
+            </article>
+
+            <article class="glass-card analyze-card">
+              <span class="analyze-icon">📖</span>
+              <h3>Readability</h3>
+              <p>Ensure your content reads clearly for your target audience and platform.</p>
+              <span class="module-badge soon">Coming Soon</span>
+            </article>
+          </div>
+        </section>
+
+        <!-- Features -->
+        <section class="section features-section" id="features">
+          <div class="section-heading">
+            <p class="eyebrow">Why it works</p>
+            <h2>Built for creators who refuse to juggle tabs.</h2>
+          </div>
+
+          <div class="feature-grid feature-grid-six">
+            <article class="glass-card feature-card">
+              <span class="feature-icon">1</span>
+              <h3>Everything in One Place</h3>
+              <p>Ideas, hooks, scripts, captions, and analysis — unified in a single creator workspace.</p>
+            </article>
+
+            <article class="glass-card feature-card">
+              <span class="feature-icon">AI</span>
+              <h3>AI Content Buddy</h3>
+              <p>An intelligent assistant that guides your entire content workflow from spark to publish.</p>
+            </article>
+
+            <article class="glass-card feature-card">
+              <span class="feature-icon">AN</span>
+              <h3>Content Analysis</h3>
+              <p>Score, refine, and improve your content with built-in analysis modules.</p>
+            </article>
+
+            <article class="glass-card feature-card">
+              <span class="feature-icon">0</span>
+              <h3>No Tab Switching</h3>
+              <p>Stop bouncing between ChatGPT, docs, and design tools. Stay in one focused workspace.</p>
+            </article>
+
+            <article class="glass-card feature-card">
+              <span class="feature-icon">WS</span>
+              <h3>Creator Workspace</h3>
+              <p>A premium dashboard designed for how creators actually work — fast, visual, organized.</p>
+            </article>
+
+            <article class="glass-card feature-card">
+              <span class="feature-icon">M+</span>
+              <h3>Beginner &amp; Professional Modes</h3>
+              <p>Simple enough for first-time creators, powerful enough for full-time content teams.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Why EaseHook -->
+        <section class="section why-section" id="why">
+          <div class="about-panel why-panel">
+            <div>
+              <p class="eyebrow">Why EaseHook AI</p>
+              <h2>EaseHook AI is not another ChatGPT.</h2>
+            </div>
+            <div class="why-content">
+              <p>Creators today lose hours switching between AI writing tools, hook generators, grammar checkers, script editors, and analytics dashboards. Every tab switch breaks focus and slows publishing.</p>
+              <p>EaseHook AI eliminates that friction. Our mission is simple: let creators complete their entire content workflow — from idea to publish — inside one intelligent workspace. No tab switching. No tool juggling. Just creation.</p>
+              <p>Whether you're drafting your first Instagram Reel or scaling a multi-platform content engine, EaseHook gives you one home for everything creators need.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Roadmap -->
+        <section class="section roadmap-section" id="roadmap">
+          <div class="section-heading section-heading-centered">
+            <p class="eyebrow">Product Roadmap</p>
+            <h2>What we're building next</h2>
+          </div>
+
+          <div class="roadmap-grid">
+            <div class="glass-card roadmap-card roadmap-done">
+              <p class="roadmap-label">Completed</p>
+              <ul class="roadmap-list">
+                <li><span class="roadmap-check done" aria-hidden="true">✔</span> Hook Generator</li>
+                <li><span class="roadmap-check done" aria-hidden="true">✔</span> AI Content Buddy</li>
+              </ul>
+            </div>
+
+            <div class="glass-card roadmap-card roadmap-upcoming">
+              <p class="roadmap-label">Coming Soon</p>
+              <ul class="roadmap-list">
+                <li><span class="roadmap-dot" aria-hidden="true">•</span> Content Doctor</li>
+                <li><span class="roadmap-dot" aria-hidden="true">•</span> Visual Analyzer</li>
+                <li><span class="roadmap-dot" aria-hidden="true">•</span> Brand Voice</li>
+                <li><span class="roadmap-dot" aria-hidden="true">•</span> Creator Memory</li>
+                <li><span class="roadmap-dot" aria-hidden="true">•</span> Analytics</li>
+                <li><span class="roadmap-dot" aria-hidden="true">•</span> Trend Explorer</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div>
+          <p>Copyright 2026 EaseHook AI.</p>
+          <span>Everything Creators Need. One Workspace. Zero Tab Switching.</span>
+        </div>
+        <div class="footer-links">
+          <a href="#workspace">Workspace</a>
+          <a href="#hook-generator">Hooks</a>
+          <a href="#roadmap">Roadmap</a>
+          <a href="#top">Back to top</a>
+        </div>
+      </footer>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Hook copied to clipboard</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
